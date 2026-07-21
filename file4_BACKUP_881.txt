@@ -1,0 +1,6 @@
+Fourth File!
+<<<<<<< HEAD
+modified!
+=======
+new_dep new line!
+>>>>>>> new_dev
